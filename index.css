@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    overflow: hidden;
+    width: 100vw;
+    max-height: 100vh;
+    position: relative;
+}
+/* 
+.buildings {
+    width: 100%;
+    height: 100%;
+    z-index: 10000;
+}
+
+.buildings img {
+    width: 100%;
+    height: 30%;
+} */
+
+.sky {
+    width: 100vw;
+    height: 45vh;
+    position: relative;
+}
+
+.sky img {
+    width: 100%;
+    height: 100%;
+}
+
+.building {
+    top: 0;
+    left: 0;
+    right: 0;
+    position: absolute;
+}
+
+.road {
+    width: 100vw;
+    height: 22.7vh;
+    background: url("/imgi_5_road.jfif.jpg") repeat-x;
+    background-size: 210px;
+    z-index: 1000;
+}
+/* 
+.road:last-of-type {
+    margin-top: 60px;
+} */
+
+.road-cont {
+    background: rgb(49, 48, 48);
+    position: relative;
+    height: 55vh;
+    display: flex;
+    flex-direction: column;
+    gap: 65px;
+}
+
+.street-light {
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    top: 40px;
+    left: 120px;
+    right: 0;
+    display: flex;
+    gap: 50px;
+    z-index: 10000;
+}
+
+.street-light img {
+    height: 150px;
+}
+
+.aeroplane {
+    top: 0;
+    right: -350px;
+    position: absolute;
+    animation: moveAeroplane 3s linear 0s infinite forwards;
+}
+
+.helicopter {
+    width: 200px;
+    top: 50px;
+    right: -350px;
+    position: absolute;
+    animation: moveThings 4s linear 0s infinite forwards;
+}
+
+.personOne {
+    width: 150px;
+    top: 110px;
+    left: -350px;
+    position: absolute;
+    animation: moveBackward 10s linear 0s infinite forwards;
+}
+
+.personTwo {
+    width: 150px;
+    top: 110px;
+    right: -350px;
+    position: absolute;
+    animation: moveThings 10s linear 0s infinite forwards;
+}
+
+.taxi {
+    width: 200px;
+    top: 180px;
+    right: -350px;
+    position: absolute;
+    z-index: 2000;
+    animation: moveThings 5s linear 0s infinite forwards;
+}
+
+.bike {
+    width: 150px;
+    top: 180px;
+    right: -350px;
+    position: absolute;
+    z-index: 2000;
+    animation: moveThings 3s linear 0s infinite forwards;
+}
+
+.truck1 {
+    width: 200px;
+    top: 270px;
+    right: -350px;
+    position: absolute;
+    z-index: 2000;
+    animation: moveThings 3s linear 0s infinite forwards;
+}
+
+.sportcar {
+    width:200px;
+    top: 480px;
+    left: -350px;
+    position: absolute;
+    z-index: 2000;
+    animation: moveBackward 2s linear 0s infinite forwards;
+}
+
+
+.truck2 {
+    width:200px;
+    top: 500px;
+    left: -350px;
+    position: absolute;
+    z-index: 2000;
+    animation: moveBackward 6s linear 0s infinite forwards;
+}
+
+
+.taxi2 {
+    width:200px;
+    top: 530px;
+    left: -350px;
+    position: absolute;
+    z-index: 2000;
+    animation: moveBackward 4s linear 0s infinite forwards;
+}
+
+.cyclist {
+    width:120px;
+    top: 520px;
+    left: -350px;
+    position: absolute;
+    z-index: 2000;
+    animation: moveBackward 8s linear 0s infinite forwards;
+}
+
+@keyframes moveAeroplane {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(-500%, 0);
+    }
+}
+
+@keyframes moveThings {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(-1000%, 0);
+    }
+}
+
+@keyframes moveBackward {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(1000%, 0);
+    }
+}
